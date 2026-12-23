@@ -9,7 +9,7 @@
 <meta name="description" content="SC design — CDジャケット、フライヤー、Tシャツデザイン、缶バッジ等のグラフィックデザイン。">
 <style>
   *{ margin:0; padding:0; box-sizing:border-box; }
-  html{ -webkit-text-size-adjust:100%; }
+  html{ -webkit-text-size-adjust:100%; background:#E1DDD1; }
   body{
     background:#E1DDD1;
     font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",YuGothic,"Noto Sans JP",sans-serif;
@@ -18,7 +18,9 @@
   section.page{ display:none; }
   section.page.active{ display:block; }
 
-  .top-stage{ position:relative; line-height:0; max-width:1440px; margin:0 auto; }
+  /* TOPも生成り色を画面の際まで。画像を全幅にし、ボタン位置（％指定）は維持 */
+  #page-top{ background:#E1DDD1; }
+  .top-stage{ position:relative; line-height:0; width:100%; background:#E1DDD1; }
   .top-stage img{ width:100%; height:auto; display:block; }
   .hot{ position:absolute; display:block; line-height:1; -webkit-tap-highlight-color:transparent; }
   .sr{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
